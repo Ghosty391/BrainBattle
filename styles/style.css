@@ -1,0 +1,618 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Strong";
+    src: url(../fonts/Strong-Regular.woff2);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Rowdies";
+    src: url(../fonts/Rowdies-Regular.woff2);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "PressStart2P";
+    src: url(../fonts/PressStart2P-Regular.woff2);
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "OdibeeSans";
+    src: url(../fonts/OdibeeSans-Regular.woff2);
+    font-weight: 400;
+}
+
+html{
+    height: 100%;
+
+    background: linear-gradient(180deg, #307cff 45.19%, #2764cd 68.27%, #1d4a99 100%);
+    background-attachment: fixed;
+}
+
+body{
+    font-family: "Strong";
+    margin: 0;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    overflow-x: hidden;
+    position: relative;
+}
+
+body::before{
+    content: "";
+
+    position: fixed;
+
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+
+    background-image: url(../images/brain.avif);
+    background-position: center;
+    background-size: cover;
+
+    opacity: 0.4;
+    filter: blur(10px);
+    z-index: -1;
+
+    pointer-events: none;
+
+}
+
+.wrapper{
+    max-width: 1440px;
+    width: 100%;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* HEADER */
+
+.header{
+    background: linear-gradient(90deg, #151e2e 0%, #293a58 41.35%, #304467 70.19%, #1d345b 100%);
+    position: relative;
+    z-index: 10;
+}
+
+.header__main-nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 0;
+
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+.header__main-nav-item{
+    font-size: 36px;
+    background: linear-gradient(194deg, #fff 45.19%, #2764cd 68.27%, #1d4a99 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header__main-nav-item:hover{
+    background: linear-gradient(180deg, #d365ff 0%, #f00 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header__box-logo{
+    max-height: 40px;
+    font-family: "OdibeeSans";
+    align-items: end;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.header__box-logo img{
+    height: 50px;
+}
+
+/* HEADER SWITCH THEME*/
+
+.header__switch-theme{
+    font-size: 30px;
+    background-color: #275EBD;
+    border-radius: 65px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+.header__switch-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+
+    background: linear-gradient(194deg, #fff 45.19%, #2764cd 68.27%, #1d4a99 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+}
+
+.header__switch-item-active{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    background: linear-gradient(180deg, #d365ff 0%, #f00 100%);
+
+    color: #275EBD;
+    -webkit-text-fill-color: #275EBD;
+    text-align: center;
+
+    line-height: 0;
+    padding-top: 2px;
+}
+
+/* MAIN */
+
+.main{
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.main__box{
+    max-width: 1090px;
+    width: 100%;
+    margin: 60px auto;
+
+    background-color: #275EBD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 60px 10px;
+    border-radius: 80px;
+
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.main__box-title{
+    display: flex;
+    flex-direction: column;
+    gap: 150px;
+}
+
+.main__title{
+    font-family: "PressStart2P";
+    font-size: 32px;
+    line-height: 1.2;
+    color: white;
+    max-width: 450px;
+}
+
+.main__subtitle{
+    font-family: "PressStart2P";
+    font-size: 30px;
+    color: white;
+    max-width: 400px;
+}
+
+.main__picture{
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 30px;
+}
+
+
+.main__about-box{
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.main__about-game {
+    font-size: 30px;
+    color: white;
+    max-width: 1130px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.main__about-title{
+    font-family: "PressStart2P";
+    font-size: 44px;
+    color: white;
+    text-align: center;
+    margin: 0 auto 40px auto;
+}
+
+.main__games {
+    margin: 0 auto;
+}
+
+.wrapper__game-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+
+/* FOOTER */
+
+.footer{
+    flex-shrink: 0;
+    background-color: #0E1726;
+    position: relative;
+    z-index: 10;
+}
+
+.footer .wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.footer__copyright{
+    font-weight: 400;
+    font-size: 26px;
+    color: #0090e2;
+}
+
+.footer__age{
+    font-family: "Rowdies";
+    font-size: 26px;
+    background: linear-gradient(194deg, #fff 45.19%, #2764cd 68.27%, #1d4a99 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.main__games .wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 165px;
+    margin: 30px auto;
+    margin-top: 60px;
+    margin-bottom: 0;
+
+    background: linear-gradient(180deg, #0c2a5e 0%, #1a58c4 100%);
+    border-radius: 80px;
+
+    padding: 45px;
+    box-sizing: border-box;
+    width: 1440px;
+    height: 880px;
+    
+}
+
+/* TEAM */
+
+.team__name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 10px;
+
+    background: linear-gradient(180deg, #307cff 45.19%, #2764cd 68.27%, #1d4a99 100%);
+
+    border-radius: 30px;
+    width: 360px;
+    height: 70px;
+}
+
+.team__input {
+    font-size: 32px;
+    color: #fff;
+
+    background-color: transparent;
+    border: none;
+
+    text-align: center;
+
+    max-width: 320px;
+}
+
+.team__input::placeholder {
+    font-family: 'Strong';
+    font-size: 32px;
+    color: #fff;
+}
+
+.team__parametres {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.team__score, .team__moves {
+    font-size: 24px;
+
+    background: linear-gradient(180deg, #307cff 45.19%, #2764cd 68.27%, #1d4a99 100%);
+
+    border-radius: 30px;
+    width: 150px;
+    height: 50px;
+
+    text-align: center;
+
+    color: #fff;
+
+    padding-top: 11px;
+}
+
+.game {
+    margin: 10px 0;
+
+    width: 360px;
+    height: 360px;
+}
+
+.team__question-block {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    color: #fff;
+
+    padding: 23px 15px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+    background: linear-gradient(180deg, #001f53 42.31%, #003288 65.38%, #003a9e 80.77%, #0044b9 100%);
+
+    border-radius: 30px;
+    width: 360px;
+    height: 280px;
+}
+
+.team__question-num {
+    font-size: 36px;
+}
+
+
+.team__question-text, .team__question-variants {
+    font-size: 20px;
+    height: 140px;
+    max-width: 330px;
+}
+
+.team__choice {
+    display: flex;
+    gap: 10px;
+}
+
+.team__test {
+    font-family: 'Rowdies';
+    font-size: 40px;
+    color: #fff;
+
+    background: linear-gradient(90deg, #00276a 22.59%, #002f81 22.6%, #00338a 31.73%, #003693 40.38%, #0042b4 63.46%, #0049c8 92.31%, #004cd0 100%);
+    border: none;
+
+    border-radius: 100px;
+    width: 80px;
+    height: 80px;
+}
+
+.team__test-num {
+    background: linear-gradient(194deg, #fff 45.19%, #2764cd 68.27%, #1d4a99 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* TEAM VERSUS */
+
+.team-versus {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 300px;
+}
+
+.team-versus__timer {
+    font-family: 'Rowdies';
+    font-size: 128px;
+
+    background: linear-gradient(180deg, #fff 0%, #36d6f6 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-align: center;
+}
+
+.team-versus img{
+    height: 500px;
+}
+
+.team-versus__button {
+    padding-top: 50px;
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 140px;
+    height: 140px;
+    border: none;
+    text-align: center;
+
+    background-image: url(../images/Play.svg);
+}
+
+.team-versus__button:hover{
+    width: 140px;
+    height: 140px;
+    background-image: url(../images/play-hover.svg);
+    filter: brightness(1.2);
+}
+
+.team-versus__button.stop {
+    background-image: url(../images/pause.svg);
+}
+
+.team-versus__button.stop:hover{
+    width: 140px;
+    height: 140px;
+}
+
+.timer-btn:active {
+    transform: scale(0.9); 
+}
+
+.team-versus__button-box {
+    text-align: center;
+}
+
+/* ENDSCREEN */
+
+.endscreen .wrapper {
+    width: 1440px;
+    height: 880px;
+    border-radius: 80px;
+
+    padding: 50px;
+    margin: 0 auto;
+    margin-top: 60px;
+
+    background: linear-gradient(180deg, #0c2a5e 0%, #1a58c4 100%);
+}
+
+.endscreen__box {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.endscreen__title {
+    font-family: "PressStart2P";
+    font-size: 48px;
+    color: #fff;
+
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.endscreen__team-block {   
+    background: linear-gradient(90deg,
+    #00276a 22.59%, #002f81 22.6%, #00338a 31.73%, #003693 40.38%, #0042b4 63.46%, #0049c8 92.31%, #004cd0 100%); 
+    font-size: 32px;
+    color: #fff;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 37px 45px;
+    border-radius: 50px;
+    width: 490px;
+    height: 682px;
+    gap: 5px;
+}
+
+.endscreen__team-picture {
+    border-radius: 30px;
+    margin-top: 20px;
+
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.rounds {
+    height: 160px;
+
+    font-family: "Rowdies";
+    font-size: 128px;
+
+    background: linear-gradient(194deg, #fff 0%, #36d6f6 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* SEPARATOR */
+
+.separator {
+    width: 100vw;
+    height: 100px;
+    margin: 60px auto;
+
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+
+    background-image: url(../images/Separator.png);
+}
+
+/* ABOUT-GAME */
+
+.about-game .wrapper {
+    padding: 56px 65px;
+    border-radius: 80px;
+    margin-bottom: 60px;
+    background: linear-gradient(180deg, #0c2a5e 0%, #1a58c4 100%);
+
+    display: flex;
+    align-items: center;
+}
+
+.about-game__controls{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 30px;
+    gap: 30px;
+}
+
+.about-game__title {
+    font-family: 'PressStart2P';
+    font-size: 40px;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.about-game__controls-team {
+    width: 350px;
+}
+
+.about-game__box{
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    gap: 20px;
+}
+.about-game__author-box img{
+    width: 535px;
+}
+
+.about-game__controls-text, .about-game__description, .about-game__author-text{
+    font-size: 36px;
+    color: #fff;
+}
+
+.about-game__description{
+    max-width: 750px;
+}

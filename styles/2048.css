@@ -1,0 +1,83 @@
+.game-container{
+    width: 360px;
+    height: 360px;
+    padding: 7px;
+    border: 7.5px solid;
+    border-image: url(../images/2048bg.svg);
+    border-image-slice: 30; 
+    border-image-repeat: stretch;
+}
+
+.game-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+
+.grid-cell{
+    width: 78px;
+    height: 78px;
+    background-color: rgba(244, 244, 244, 0.5);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.grid-cell[data-value]{
+    transition: background-color .2s;
+}
+
+.new-tile{
+    animation: spawntile .3s;
+}
+
+@keyframes spawntile{
+    from {
+        opacity: 0;
+        transform: scale(.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.grid-cell[data-value="2"]{
+    background-color: #37a8c0;
+}
+.grid-cell[data-value="4"]{
+    background-color: #bf9d41;
+}
+.grid-cell[data-value="8"]{
+    background-color: #bf5d41;
+}
+.grid-cell[data-value="16"]{
+    background-color: #788dc1;
+}
+.grid-cell[data-value="32"]{
+    background-color: #bf2083;
+}
+.grid-cell[data-value="64"]{
+    background-color: #af20c9;
+}
+.grid-cell[data-value="128"]{
+    background-color: #bf2041;
+}
+.grid-cell[data-value="256"]{
+    background-color: #37a8c0;
+}
+.grid-cell[data-value="512"]{
+    background-color: #bf9d41;
+}
+.grid-cell[data-value="1024"]{
+    background-color: #bf5d41;
+}
+.grid-cell[data-value="2048"]{
+    background-color: #788dc1;
+}
+.grid-cell[data-value="4096"]{
+    background-color: #ff009d;
+}

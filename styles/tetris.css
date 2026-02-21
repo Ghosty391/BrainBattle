@@ -1,0 +1,96 @@
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(10, auto); /* 10 колонок */
+  grid-template-rows: repeat(13, auto);    /* 13 рядов */
+  padding: 5px;
+  gap: 2px;
+  background-color: rgba(1, 8, 89, 0.4);
+  border-radius: 6px;
+  margin: 10px auto;
+  width: fit-content; 
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.grid > div {
+  /* Оптимальный размер для 13 рядов */
+  --cell-size: 24px; 
+  height: var(--cell-size);
+  width: var(--cell-size);
+  background-color: rgba(126, 150, 221, 0.1);
+  border-radius: 3px;
+  transition: background-color 0.2s;
+}
+
+/* Адаптация для экранов ноутбуков */
+@media (max-height: 800px) {
+  .grid > div { --cell-size: 20px; }
+  .grid { margin: 5px auto; }
+}
+.grid>div.ghost {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.grid>div.I {
+  background-color: #6be1ec;
+}
+
+.grid>div.J {
+  background-color: #5eb0f3;
+}
+
+.grid>div.L {
+  background-color: #f2c35b;
+}
+
+.grid>div.O {
+  background-color: #f7e562;
+}
+
+.grid>div.S {
+  background-color: #7be17b;
+}
+
+.grid>div.Z {
+  background-color: #de5c6b;
+}
+
+.grid>div.T {
+  background-color: #b276f3;
+}
+
+.grid>div.I,
+.grid>div.J,
+.grid>div.L,
+.grid>div.O,
+.grid>div.S,
+.grid>div.T,
+.grid>div.Z,
+.grid>div.ghost,
+.grid>div.sad {
+  box-shadow: inset 2px 2px 2px rgba(255, 255, 255, 0.2),
+    inset -2px -2px 2px rgba(1, 8, 89, 0.2);
+}
+
+.grid>div.sad {
+  background-color: #f2c35b;
+  transition: background-color 0.5s, box-shadow 0.5s;
+}
+
+.grid>div.hide {
+  animation: hide 0.5s;
+}
+
+@keyframes hide {
+  0% {
+    transform: scale(0.8) rotate(30deg);
+  }
+
+  45% {
+    transform: scale(0.8) rotate(-30deg);
+  }
+
+  90% {
+    transform: scale(1) rotate(0);
+  }
+}

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048</title>
+    <link rel="icon" href="images/logo.svg" type="image/x-icon">
+
+    <link rel="stylesheet" href="styles/reset.css">
+    
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/2048.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="wrapper">
+            <nav class="header__main-nav">
+
+                <div class="header__switch-theme">
+                    <span class="header__switch-item-active"><b>Ф</b></span>
+                    <span class="header__switch-item"><b>М</b></span>
+                    <span class="header__switch-item"><b>И</b></span>
+                </div>
+
+                <div class="header__box-logo header__main-nav-item">
+                    <img src="images/logo.svg" alt="logo BrainBattle" class="header__logo">
+                    <a href="index.html" class="header__logo-title">BrainBattle</a>
+                </div>
+
+                <li class="header__main-nav-item"><a href="#" class="header__main-nav-link">2048</a></li>
+                <li class="header__main-nav-item"><a href="gameTetris.html" class="header__main-nav-link">Тетрис</a></li>
+                <li class="header__main-nav-item"><a href="gameSnake.html" class="header__main-nav-link">Змейка</a></li>
+            </nav>
+        </div>
+    </header>
+
+    <section class="main__games">
+        <div class="wrapper">
+            <div class="team__block" id="team-1">
+                <h2 class="team__name">
+                    <input class="team__input" type="text" placeholder="Команда № 1" id="team-name-1">
+                </h2>
+                <div class="team__parametres">
+                    <div class="team__score">
+                        <span class="team__score-text">Счёт:</span>
+                        <span class="team__score-counter">0</span>
+                    </div>
+                    <div class="team__moves">
+                        <span class="team__moves-text">Ходов:</span>
+                        <span class="team__moves-counter">0</span>
+                    </div>
+                </div>
+                <div class="game">
+                    <div class="game-container">
+                        <div class="game-grid">
+                            <div class="grid-cell" data-row="0" data-col="0"></div>
+                            <div class="grid-cell" data-row="0" data-col="1"></div>
+                            <div class="grid-cell" data-row="0" data-col="2"></div>
+                            <div class="grid-cell" data-row="0" data-col="3"></div>
+
+                            <div class="grid-cell" data-row="1" data-col="0"></div>
+                            <div class="grid-cell" data-row="1" data-col="1"></div>
+                            <div class="grid-cell" data-row="1" data-col="2"></div>
+                            <div class="grid-cell" data-row="1" data-col="3"></div>
+
+                            <div class="grid-cell" data-row="2" data-col="0"></div>
+                            <div class="grid-cell" data-row="2" data-col="1"></div>
+                            <div class="grid-cell" data-row="2" data-col="2"></div>
+                            <div class="grid-cell" data-row="2" data-col="3"></div>
+
+                            <div class="grid-cell" data-row="3" data-col="0"></div>
+                            <div class="grid-cell" data-row="3" data-col="1"></div>
+                            <div class="grid-cell" data-row="3" data-col="2"></div>
+                            <div class="grid-cell" data-row="3" data-col="3"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="team__question-block">
+                    <h3 class="team__question-num">
+                        <span class="team__question-title">Вопрос №</span>
+                        <span class="team__question-counter">01</span>
+                    </h3>
+                    <p class="team__question-text">Текст вопроса</p>
+                    <div class="team__question-variants">
+                        Вариант ответа 1<br>
+                        Вариант ответа 2<br>
+                        Вариант ответа 3<br>
+                        Вариант ответа 4
+                    </div>
+                </div>
+            </div>
+
+            <div class="team-versus">
+                <div class="team-versus__timer" id="timer-display">1:00</div>
+                <img src="images/Versus.svg" alt="versus">
+                <div class="team-versus__button-box"><button class="team-versus__button" id="button-timer"></button></div>
+            </div>
+
+            <div class="team__block" id="team-2">
+                <h2 class="team__name">
+                    <input class="team__input" type="text" placeholder="Команда № 2" id="team-name-2">
+                </h2>
+                <div class="team__parametres">
+                    <div class="team__score">
+                        <span class="team__score-text">Счёт:</span>
+                        <span class="team__score-counter">0</span>
+                    </div>
+                    <div class="team__moves">
+                        <span class="team__moves-text">Ходов:</span>
+                        <span class="team__moves-counter">0</span>
+                    </div>
+                </div>
+                <div class="game">
+                    <div class="game-container">
+                        <div class="game-grid">
+                            <div class="grid-cell" data-row="0" data-col="0"></div>
+                            <div class="grid-cell" data-row="0" data-col="1"></div>
+                            <div class="grid-cell" data-row="0" data-col="2"></div>
+                            <div class="grid-cell" data-row="0" data-col="3"></div>
+
+                            <div class="grid-cell" data-row="1" data-col="0"></div>
+                            <div class="grid-cell" data-row="1" data-col="1"></div>
+                            <div class="grid-cell" data-row="1" data-col="2"></div>
+                            <div class="grid-cell" data-row="1" data-col="3"></div>
+
+                            <div class="grid-cell" data-row="2" data-col="0"></div>
+                            <div class="grid-cell" data-row="2" data-col="1"></div>
+                            <div class="grid-cell" data-row="2" data-col="2"></div>
+                            <div class="grid-cell" data-row="2" data-col="3"></div>
+
+                            <div class="grid-cell" data-row="3" data-col="0"></div>
+                            <div class="grid-cell" data-row="3" data-col="1"></div>
+                            <div class="grid-cell" data-row="3" data-col="2"></div>
+                            <div class="grid-cell" data-row="3" data-col="3"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="team__question-block">
+                    <h3 class="team__question-num">
+                        <span class="team__question-title">Вопрос №</span>
+                        <span class="team__question-counter">01</span>
+                    </h3>
+                    <p class="team__question-text">Текст вопроса</p>
+                    <div class="team__question-variants">
+                        Вариант ответа 1<br>
+                        Вариант ответа 2<br>
+                        Вариант ответа 3<br>
+                        Вариант ответа 4
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="endscreen hidden">
+        <div class="wrapper">
+            <h2 class="endscreen__title">Раунд окончен!</h2>
+            <div class="endscreen__box">
+                <div class="endscreen__team-block">
+                    <p class="endscreen__team-name">Команда № 1</p> 
+                    <p class="endscreen__result">
+                        <span class="endscreen__score">Результат:</span>
+                        <span class="endscreen__score-counter">3423</span>
+                    </p>
+                    <p class="endscreen__answers">
+                        <span class="endscreen__corr-ans">Правильных ответов:</span>
+                        <span class="endscreen__corr-ans-counter">13/20</span>
+                    </p>
+                    <img class="endscreen__team-picture" src="images/bad_memes/2.avif"></img>
+                </div>
+                <p class="rounds">0 : 0</p>
+                <div class="endscreen__team-block">
+                    <p class="endscreen__team-name">Команда № 1</p> 
+                    <p class="endscreen__result">
+                        <span class="endscreen__score">Результат:</span>
+                        <span class="endscreen__score-counter">3423</span>
+                    </p>
+                    <p class="endscreen__answers">
+                        <span class="endscreen__corr-ans">Правильных ответов:</span>
+                        <span class="endscreen__corr-ans-counter">13/20</span>
+                    </p>
+                    <img class="endscreen__team-picture" src="images/bad_memes/2.avif"></img>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="separator"></div>
+
+    <section class="about-game">
+        <div class="wrapper">
+            <div class="about-game__box">
+                <h2 class="about-game__title">Управление</h2>
+                <div class="about-game__controls">
+                    <div class="about-game__controls-team">
+                        <p class="about-game__controls-text">
+                        Для первой команды: <br>
+                        <span class="about-game__arrows">
+                            <img src="images/WASD.svg" alt="">
+                        </span> - перемещение <br> 
+                        LShift - выбор ответа <br>
+                        LCtrl - подтверждение
+                        </p>
+                    </div>
+                    <div class="about-game__controls-team">
+                        <p class="about-game__controls-text">
+                        Для второй команды: <br>
+                        <span class="about-game__arrows">
+                            <img src="images/Arrows.svg" alt="">
+                        </span> - перемещение <br>
+                        RShift - выбор ответа <br>
+                        RCtrl - подтверждение
+                        </p>
+                    </div>
+                </div>
+                
+                    <div class="about-game__description">
+                        <h2 class="about-game__title">Об игре</h2>
+                        Игра 2048 - это логическая игра, в которой игрок должен соединять квадраты с одинаковыми числами,
+                        чтобы получить квадрат с числом 2048. На игровом  поле расположены квадраты разных значений,
+                        начиная от 2 и заканчивая  2048. Игрок должен двигать квадраты в одном направлении 
+                        (вверх, вниз,  влево или вправо), чтобы соединять квадраты с одинаковыми числами. 
+                        При  каждом ходе на игровом поле появляется новый квадрат со значением 2 или 4. 
+                        Если на поле нет больше свободных ячеек или невозможно продолжить игру, то игра заканчивается.
+                    </div>
+            </div>
+            <div class="about-game__author-box">
+                    <img src="images/Creator2048.avif" alt="Creator2048">
+                    <p class="about-game__author-text"> Габриэле Чирулли - создатель 2048</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="wrapper">
+            <p class="footer__copyright">BrainBattle.ru © 2026</p>
+            <p class="footer__age">0+</p>
+        </div>
+    </footer>
+    
+    <script src="scripts/script.js"></script>
+    <script src="scripts/game2048.js"></script>
+
+</body>
+</html>
